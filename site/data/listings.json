@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-11-27T00:07:44.733Z",
+  "generatedAt": "2026-12-01T01:44:52.786Z",
   "listings": [
+    {
+      "images": [
+        "img/fb/fb-697b4d41/1.jpg"
+      ],
+      "id": "fb-697b4d41",
+      "category": "rent",
+      "title": "Хан Эрдэнэ Ресиденс 3 өрөө байр — түрээс",
+      "location": null,
+      "rooms": 3,
+      "areaM2": null,
+      "landM2": null,
+      "floor": "3",
+      "price": null,
+      "priceText": "2+1 нөхцөлтэй",
+      "phone": "9952-8028",
+      "description": "ХАН ЭРДЭНЭ РЕСИДЕНС #3өрөөбайр #ТҮРЭЭСЛҮҮЛНЭ\n2+1 нөхцөлтэй\n3 давхарт",
+      "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02SVGpRwPLX7yQtmpbirHapbg4jKwhVkvrg8sJ2fpQGhJAiaVeyZPsKisNNmSUPiUol&id=61593044292253",
+      "fbPostId": null,
+      "latitude": null,
+      "longitude": null
+    },
     {
       "images": [
         "img/fb/fb-50853b8f/1.jpg",
