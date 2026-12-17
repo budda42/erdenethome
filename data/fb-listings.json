@@ -2,6 +2,31 @@
   "_comment": "Facebook хуудаснаас (Отгон Багана) татсан зарууд. Засаад `npm run pages:data` ажиллуулна.",
   "listings": [
     {
+      "id": "fb-74690216",
+      "category": "apartment",
+      "title": "E Tower 2 өрөө шинэ байр",
+      "location": null,
+      "rooms": 2,
+      "areaM2": 46.57,
+      "landM2": null,
+      "floor": "16/6",
+      "price": null,
+      "priceText": null,
+      "phone": "9952-8028",
+      "description": "E TOWER #ШИНЭ #2өрөөбайр #машхямд #ХУДАЛДАНА\n46.57мкв. | 16/6 давхарт\nХарууц: Урагшаа харсан",
+      "images": [
+        "img/fb/fb-74690216/1.jpg",
+        "img/fb/fb-74690216/2.jpg",
+        "img/fb/fb-74690216/3.jpg",
+        "img/fb/fb-74690216/4.jpg",
+        "img/fb/fb-74690216/5.jpg"
+      ],
+      "source": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Ct2B3CMDptccgYh3vL18gPhs42sD8HEAGvW219BDsHznXApQ5VVegGCtV2fpQQqFl&id=61593044292253",
+      "fbPostId": "122136614757434809",
+      "latitude": null,
+      "longitude": null
+    },
+    {
       "id": "fb-392c5490",
       "category": "apartment",
       "title": "Өнөр хотхон 2 өрөө байр",
